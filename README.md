@@ -54,6 +54,3 @@ Step 4	PART 8 · 3장	나만의 도메인 연결(DuckDNS · 내도메인한국 �
 5. 실전 확장 추천
 Step 2 테스트까지 모두 통과했다면, Antigravity 채팅창에 말로 주문해 독자 본인이 원하는 기능을 직접 추가해 보시기를 추천합니다. (예: 텔레그램·이메일 체결 알림, 원화(KRW) 환산 자산 표시, 이평선 추세 차트 그래프, VIX·RSI 참고 패널 등)
 단, 새 기능을 추가한 뒤에도 반드시 모의투자 모드에서 먼저 동작과 주문 로그를 검증한 뒤 실거래에 반영하세요.
-[참고 링크]
-초보자용 독자 배포 프로그램 (LV3_Program .exe): https://github.com/Benmin-korea/LV3_Program
-유튜브 사용법 안내 (@BenminTV): https://www.youtube.com/@BenminTV ("무릎에서 사서 어깨에 팔아라" 재생목록 확인)
